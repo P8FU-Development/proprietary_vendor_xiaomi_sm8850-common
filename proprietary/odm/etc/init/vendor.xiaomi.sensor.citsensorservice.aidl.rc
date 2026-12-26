@@ -7,6 +7,7 @@ service citsensorservice  /odm/bin/hw/vendor.xiaomi.sensor.citsensorservice.aidl
     user system
     group system input
     capabilities SYS_NICE
+    interface aidl vendor.xiaomi.sensor.citsensorservice.ICitSensorService/default
 
 on post-fs-data
     #aon dum dir
