@@ -1820,7 +1820,7 @@
         minSampleRate="16000" maxSampleRate="48000"
         minChannels="1" maxChannels="1" />
 
-    <AudioEncoderCap name="heaacps" enabled="true"
+    <AudioEncoderCap name="heaacps" enabled="false"
         minBitRate="128000" maxBitRate="128000"
         minSampleRate="44100" maxSampleRate="48000"
         minChannels="2" maxChannels="2" />
@@ -1835,7 +1835,7 @@
         minSampleRate="8000" maxSampleRate="8000"
         minChannels="1" maxChannels="1" />
 
-    <AudioEncoderCap name="lpcm" enabled="true"
+    <AudioEncoderCap name="lpcm" enabled="false"
         minBitRate="768000" maxBitRate="4608000"
         minSampleRate="8000" maxSampleRate="48000"
         minChannels="1" maxChannels="6" />
